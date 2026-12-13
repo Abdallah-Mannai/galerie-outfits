@@ -2010,6 +2010,216 @@ window.PRIX = {
    "actuel": 42.99,
    "min": 42.99,
    "dispo": true
+  },
+  "acc1": {
+   "nom": "Armani Stronger With You Intensely 100 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/armani/emporio-stronger-with-you-intensely-eau-de-parfum-pour-homme/p-15802363/",
+   "depart": 66.8,
+   "ancien": 141.0,
+   "actuel": 66.8,
+   "min": 66.8,
+   "dispo": true
+  },
+  "acc2": {
+   "nom": "YSL Y 60 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/yves-saint-laurent/y-eau-de-parfum-pour-homme/p-15775664/",
+   "depart": 64.6,
+   "ancien": 120.0,
+   "actuel": 64.6,
+   "min": 64.6,
+   "dispo": true
+  },
+  "acc3": {
+   "nom": "YSL MYSLF 60 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/yves-saint-laurent/myslf-eau-de-parfum-pour-homme/p-16196407/",
+   "depart": 61.1,
+   "ancien": 124.0,
+   "actuel": 61.1,
+   "min": 61.1,
+   "dispo": true
+  },
+  "acc4": {
+   "nom": "Versace Eros 100 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/versace/eros-eau-de-toilette-pour-homme/p-100109/",
+   "depart": 61.4,
+   "ancien": null,
+   "actuel": 61.4,
+   "min": 61.4,
+   "dispo": true
+  },
+  "acc5": {
+   "nom": "Dior Sauvage 60 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/dior/sauvage-eau-de-toilette-pour-homme/p-513974/",
+   "depart": 71.1,
+   "ancien": null,
+   "actuel": 71.1,
+   "min": 71.1,
+   "dispo": true
+  },
+  "acc6": {
+   "nom": "Jean Paul Gaultier Le Male Elixir 75 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/jean-paul-gaultier/le-male-elixir-parfum-pour-homme/p-16186905/",
+   "depart": 76.5,
+   "ancien": null,
+   "actuel": 76.5,
+   "min": 76.5,
+   "dispo": true
+  },
+  "acc7": {
+   "nom": "Lattafa Khamrah 100 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/lattafa/khamrah-eau-de-parfum-mixte/p-16146533/",
+   "depart": 25.7,
+   "ancien": 42.0,
+   "actuel": 25.7,
+   "min": 25.7,
+   "dispo": true
+  },
+  "acc8": {
+   "nom": "Lattafa Asad 100 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/lattafa/asad-eau-de-parfum-pour-homme/p-16145677/",
+   "depart": 17.4,
+   "ancien": 31.0,
+   "actuel": 17.4,
+   "min": 17.4,
+   "dispo": true
+  },
+  "acc9": {
+   "nom": "Casio Vintage dorée",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/casio-collection-retro-montre-a-affichage-digital-goldfarben-c1552e005-f11.html",
+   "depart": 57.95,
+   "ancien": 64.95,
+   "actuel": 57.95,
+   "min": 57.95,
+   "dispo": true
+  },
+  "acc10": {
+   "nom": "Casio noire à aiguilles",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/casio-unisex-montre-black-c1554m018-q12.html",
+   "depart": 26.95,
+   "ancien": 29.95,
+   "actuel": 26.95,
+   "min": 26.95,
+   "dispo": true
+  },
+  "acc11": {
+   "nom": "Casquette New Era Yankees noire",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/new-era-9forty-mlb-new-york-yankees-casquette-black-ne352b0mi-q11.html",
+   "depart": 22.95,
+   "ancien": 25.95,
+   "actuel": 22.95,
+   "min": 22.95,
+   "dispo": true
+  },
+  "acc12": {
+   "nom": "Casquette Ralph Lauren noire",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/polo-ralph-lauren-cotton-twill-ball-cap-casquette-black-po252p003-q12.html",
+   "depart": 54.0,
+   "ancien": 60.0,
+   "actuel": 54.0,
+   "min": 54.0,
+   "dispo": true
+  },
+  "acc13": {
+   "nom": "Bonnet The North Face noir",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/the-north-face-mini-logo-box-unisex-bonnet-black-th354b00z-q11.html",
+   "depart": 26.45,
+   "ancien": 31.95,
+   "actuel": 26.45,
+   "min": 26.45,
+   "dispo": true
+  },
+  "acc14": {
+   "nom": "Bonnet Tommy Hilfiger noir",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/tommy-hilfiger-flag-beanie-unisex-bonnet-black-to154p01o-q11.html",
+   "depart": 35.95,
+   "ancien": 44.95,
+   "actuel": 35.95,
+   "min": 35.95,
+   "dispo": true
+  },
+  "acc15": {
+   "nom": "Bonnet court en laine noir",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/bonnet-court-100-laine-p01942306.html?v1=605254774",
+   "depart": 22.95,
+   "ancien": null,
+   "actuel": 22.95,
+   "min": 22.95,
+   "dispo": true
+  },
+  "acc16": {
+   "nom": "Sac banane The North Face Jester",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/the-north-face-jester-lumbar-sac-banane-black-th354h01x-q13.html",
+   "depart": 29.6,
+   "ancien": 37.0,
+   "actuel": 29.6,
+   "min": 29.6,
+   "dispo": true
+  },
+  "acc17": {
+   "nom": "Sac banane Tommy Jeans noir",
+   "boutique": "Zalando",
+   "url": "https://www.zalando.fr/tommy-jeans-ess-daily-sac-banane-black-tob52h076-q11.html",
+   "depart": 37.65,
+   "ancien": 49.95,
+   "actuel": 37.65,
+   "min": 37.65,
+   "dispo": true
+  },
+  "acc18": {
+   "nom": "Chaîne fine en acier argentée",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/chaine-a-maillons-en-acier-inoxydable-p00441300.html?v1=551725462",
+   "depart": 22.95,
+   "ancien": null,
+   "actuel": 22.95,
+   "min": 22.95,
+   "dispo": true
+  },
+  "acc19": {
+   "nom": "Chevalière en acier argentée",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/bague-chevaliere-en-acier-oxydable-p00441305.html?v1=551725461",
+   "depart": 17.95,
+   "ancien": null,
+   "actuel": 17.95,
+   "min": 17.95,
+   "dispo": true
+  },
+  "acc20": {
+   "nom": "Ceinture en cuir noire",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/ceinture-basique-en-cuir-p02823404.html?v1=605316559",
+   "depart": 29.95,
+   "ancien": null,
+   "actuel": 29.95,
+   "min": 29.95,
+   "dispo": true
+  },
+  "acc21": {
+   "nom": "Gants en cuir noirs",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/gants-basiques-cuir-p03921300.html?v1=612926570",
+   "depart": 29.95,
+   "ancien": null,
+   "actuel": 29.95,
+   "min": 29.95,
+   "dispo": true
   }
  }
 };
