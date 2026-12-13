@@ -12,4 +12,5 @@ git diff --cached --quiet
 if ($LASTEXITCODE -eq 0) { Write-Output 'Rien de nouveau a publier.'; exit 0 }
 git commit -q -m ("Mise a jour de la galerie " + (Get-Date -Format 'yyyy-MM-dd HH:mm'))
 git push -q origin main
+if ($LASTEXITCODE -ne 0) { Write-Output 'ECHEC : envoi sur GitHub impossible.'; exit 1 }
 Write-Output 'Publie.'
