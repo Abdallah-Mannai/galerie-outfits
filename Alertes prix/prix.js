@@ -2220,6 +2220,76 @@ window.PRIX = {
    "actuel": 29.95,
    "min": 29.95,
    "dispo": true
+  },
+  "pull56": {
+   "nom": "Pull col zippé marine",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/pull-regular-fit-col-zip-p06674347.html?v1=550334870",
+   "depart": 29.97,
+   "ancien": 49.95,
+   "actuel": 29.97,
+   "min": 29.97,
+   "dispo": true
+  },
+  "pull57": {
+   "nom": "Pull col zippé Uniqlo marine",
+   "boutique": "Uniqlo",
+   "url": "https://www.uniqlo.com/fr/fr/products/E486078-000/00?colorDisplayCode=69",
+   "depart": 39.9,
+   "ancien": 49.9,
+   "actuel": 39.9,
+   "min": 39.9,
+   "dispo": true
+  },
+  "veste70": {
+   "nom": "Doudoune en duvet gris anthracite",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/blouson-80-duvet---20-plumes-deperlant-p04302200.html?v1=560306371",
+   "depart": 47.97,
+   "ancien": 79.95,
+   "actuel": 47.97,
+   "min": 47.97,
+   "dispo": true
+  },
+  "veste69": {
+   "nom": "Blouson en toile de coton camel",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/blouson-oversize-en-toile-de-coton-p01437326.html?v1=557781560",
+   "depart": 69.95,
+   "ancien": null,
+   "actuel": 69.95,
+   "min": 69.95,
+   "dispo": true
+  },
+  "shoe39": {
+   "nom": "Baskets rétro en cuir gris",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/basket-en-cuir-style-retro-p12301820.html?v1=545426133",
+   "depart": 27.57,
+   "ancien": 45.95,
+   "actuel": 27.57,
+   "min": 27.57,
+   "dispo": true
+  },
+  "shoe40": {
+   "nom": "Bottines en daim marron à lacets",
+   "boutique": "Zara",
+   "url": "https://www.zara.com/fr/fr/bottines-en-cuir-a-lacets-p12008820.html?v1=553620789",
+   "depart": 69.95,
+   "ancien": null,
+   "actuel": 69.95,
+   "min": 69.95,
+   "dispo": true
+  },
+  "acc22": {
+   "nom": "Armaf Club de Nuit Intense Man 105 ml",
+   "boutique": "Notino",
+   "url": "https://www.notino.fr/armaf/club-de-nuit-men-intense-eau-de-toilette-pour-homme/p-654777/",
+   "depart": 25.5,
+   "ancien": null,
+   "actuel": 25.5,
+   "min": 25.5,
+   "dispo": true
   }
  }
 };
