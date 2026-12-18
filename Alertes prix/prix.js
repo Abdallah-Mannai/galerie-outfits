@@ -1,5 +1,5 @@
 window.PRIX = {
- "verifie": "2026-12-12",
+ "verifie": "2026-12-18",
  "pieces": {
   "pant1": {
    "nom": "Jean baggy bleu",
@@ -657,8 +657,8 @@ window.PRIX = {
    "url": "https://www.idealo.fr/prix/877050/timberland-6-inch-premium-boots-daim-ble-10061.html",
    "depart": 161.7,
    "ancien": 230.0,
-   "actuel": 161.7,
-   "min": 161.7,
+   "actuel": 156.7,
+   "min": 156.7,
    "dispo": true
   },
   "shoe17": {
@@ -789,7 +789,7 @@ window.PRIX = {
    "ancien": null,
    "actuel": 23.97,
    "min": 23.97,
-   "dispo": true
+   "dispo": false
   },
   "pull21": {
    "nom": "Polo en laine anthracite",
@@ -1249,7 +1249,7 @@ window.PRIX = {
    "ancien": null,
    "actuel": 59.95,
    "min": 59.95,
-   "dispo": true
+   "dispo": false
   },
   "pull37": {
    "nom": "Pull torsadé bleu marine",
@@ -1457,8 +1457,8 @@ window.PRIX = {
    "url": "https://www.deporvillage.fr/veste-a-capuche-carhartt-duck-active-marron",
    "depart": 138.95,
    "ancien": 179.99,
-   "actuel": 138.95,
-   "min": 138.95,
+   "actuel": 134.95,
+   "min": 134.95,
    "dispo": true
   },
   "veste52": {
@@ -1467,7 +1467,7 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/type-iii-sherpa-trucker-jacket",
    "depart": 66.99,
    "ancien": 139.95,
-   "actuel": 66.99,
+   "actuel": 73.99,
    "min": 66.99,
    "dispo": true
   },
@@ -1477,7 +1477,7 @@ window.PRIX = {
    "url": "https://www.deporvillage.fr/veste-the-north-face-aconcagua-gris-fonce",
    "depart": 119.95,
    "ancien": 190.0,
-   "actuel": 119.95,
+   "actuel": 125.95,
    "min": 119.95,
    "dispo": true
   },
@@ -1487,7 +1487,7 @@ window.PRIX = {
    "url": "https://www.kastner-oehler.fr/carhartt-wip-sweatjacke-chase-gris-7720449.html",
    "depart": 76.0,
    "ancien": 95.0,
-   "actuel": 76.0,
+   "actuel": 95.0,
    "min": 76.0,
    "dispo": true
   },
@@ -1499,7 +1499,7 @@ window.PRIX = {
    "ancien": 119.99,
    "actuel": 80.0,
    "min": 80.0,
-   "dispo": true
+   "dispo": false
   },
   "veste56": {
    "nom": "adidas Firebird bleu",
@@ -1537,7 +1537,7 @@ window.PRIX = {
    "url": "https://www.deporvillage.fr/sweat-a-capuche-lacoste-classic-fit-zippe-bleu-marine",
    "depart": 101.95,
    "ancien": 150.0,
-   "actuel": 101.95,
+   "actuel": 104.95,
    "min": 101.95,
    "dispo": true
   },
@@ -1547,8 +1547,8 @@ window.PRIX = {
    "url": "https://www.kastner-oehler.fr/carhartt-wip-sweat-a-capuche-hoodie-chase-marron-7780658.html",
    "depart": 71.2,
    "ancien": 89.0,
-   "actuel": 71.2,
-   "min": 71.2,
+   "actuel": 65.99,
+   "min": 65.99,
    "dispo": true
   },
   "pull43": {
@@ -1557,7 +1557,7 @@ window.PRIX = {
    "url": "https://www.kastner-oehler.fr/carhartt-wip-sweat-a-capuche-hoodie-chase-gris-7720436.html",
    "depart": 71.96,
    "ancien": 89.95,
-   "actuel": 71.96,
+   "actuel": 89.95,
    "min": 71.96,
    "dispo": true
   },
@@ -1597,8 +1597,8 @@ window.PRIX = {
    "url": "https://www.deporvillage.fr/sweat-ralph-lauren-estate-rib-half-zip-bleu-marine",
    "depart": 148.95,
    "ancien": 200.0,
-   "actuel": 148.95,
-   "min": 148.95,
+   "actuel": 142.95,
+   "min": 142.95,
    "dispo": true
   },
   "pant44": {
@@ -1639,7 +1639,7 @@ window.PRIX = {
    "ancien": 120.0,
    "actuel": 57.99,
    "min": 57.99,
-   "dispo": true
+   "dispo": false
   },
   "pant48": {
    "nom": "Jogging adidas Spacer noir",
@@ -1687,8 +1687,8 @@ window.PRIX = {
    "url": "https://www.tradeinn.com/dressinn/fr/new-balance-baskets-530/138574404/p",
    "depart": 88.99,
    "ancien": 120.0,
-   "actuel": 88.99,
-   "min": 88.99,
+   "actuel": 84.99,
+   "min": 84.99,
    "dispo": true
   },
   "shoe32": {
@@ -1717,7 +1717,7 @@ window.PRIX = {
    "url": "https://www.snipes.com/fr-fr/p/adidas-originals-handball-spezial-bleu-39446/178033",
    "depart": 87.99,
    "ancien": 109.99,
-   "actuel": 87.99,
+   "actuel": 109.99,
    "min": 87.99,
    "dispo": true
   },
@@ -1737,7 +1737,7 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/berkley-chore-coat-2",
    "depart": 51.99,
    "ancien": 129.95,
-   "actuel": 51.99,
+   "actuel": 59.99,
    "min": 51.99,
    "dispo": true
   },
@@ -1757,8 +1757,8 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/ls-twill-filled-jacket-charcoal-heather",
    "depart": 45.99,
    "ancien": 169.9,
-   "actuel": 45.99,
-   "min": 45.99,
+   "actuel": 41.99,
+   "min": 41.99,
    "dispo": true
   },
   "veste64": {
@@ -1857,8 +1857,8 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/pima-cotton-cashmere-sweater-navy-blue-4",
    "depart": 66.99,
    "ancien": 139.9,
-   "actuel": 66.99,
-   "min": 66.99,
+   "actuel": 65.99,
+   "min": 65.99,
    "dispo": true
   },
   "pull53": {
@@ -1877,8 +1877,8 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/oxford-solid-regular-fit-shirt-white-traditional",
    "depart": 46.99,
    "ancien": 89.95,
-   "actuel": 46.99,
-   "min": 46.99,
+   "actuel": 44.99,
+   "min": 44.99,
    "dispo": true
   },
   "pull55": {
@@ -1957,8 +1957,8 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/core-relaxed-straight-fit-cool-wool-blend-chino-black",
    "depart": 60.99,
    "ancien": 149.95,
-   "actuel": 60.99,
-   "min": 60.99,
+   "actuel": 55.99,
+   "min": 55.99,
    "dispo": true
   },
   "pant57": {
@@ -1977,8 +1977,8 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/macleef-espresso",
    "depart": 99.99,
    "ancien": 199.95,
-   "actuel": 99.99,
-   "min": 99.99,
+   "actuel": 89.99,
+   "min": 89.99,
    "dispo": true
   },
   "shoe36": {
@@ -2007,8 +2007,8 @@ window.PRIX = {
    "url": "https://www.otrium.fr/product/tjm-cupsole-leather-shoes-white",
    "depart": 42.99,
    "ancien": 99.9,
-   "actuel": 42.99,
-   "min": 42.99,
+   "actuel": 41.99,
+   "min": 41.99,
    "dispo": true
   },
   "acc1": {
@@ -2017,7 +2017,7 @@ window.PRIX = {
    "url": "https://www.notino.fr/armani/emporio-stronger-with-you-intensely-eau-de-parfum-pour-homme/p-15802363/",
    "depart": 66.8,
    "ancien": 141.0,
-   "actuel": 66.8,
+   "actuel": 67.1,
    "min": 66.8,
    "dispo": true
   },
@@ -2037,7 +2037,7 @@ window.PRIX = {
    "url": "https://www.notino.fr/yves-saint-laurent/myslf-eau-de-parfum-pour-homme/p-16196407/",
    "depart": 61.1,
    "ancien": 124.0,
-   "actuel": 61.1,
+   "actuel": 62.6,
    "min": 61.1,
    "dispo": true
   },
@@ -2067,7 +2067,7 @@ window.PRIX = {
    "url": "https://www.notino.fr/jean-paul-gaultier/le-male-elixir-parfum-pour-homme/p-16186905/",
    "depart": 76.5,
    "ancien": null,
-   "actuel": 76.5,
+   "actuel": 86.1,
    "min": 76.5,
    "dispo": true
   },
@@ -2077,8 +2077,8 @@ window.PRIX = {
    "url": "https://www.notino.fr/lattafa/khamrah-eau-de-parfum-mixte/p-16146533/",
    "depart": 25.7,
    "ancien": 42.0,
-   "actuel": 25.7,
-   "min": 25.7,
+   "actuel": 24.4,
+   "min": 24.4,
    "dispo": true
   },
   "acc8": {
@@ -2087,8 +2087,8 @@ window.PRIX = {
    "url": "https://www.notino.fr/lattafa/asad-eau-de-parfum-pour-homme/p-16145677/",
    "depart": 17.4,
    "ancien": 31.0,
-   "actuel": 17.4,
-   "min": 17.4,
+   "actuel": 16.7,
+   "min": 16.7,
    "dispo": true
   },
   "acc9": {
@@ -2097,8 +2097,8 @@ window.PRIX = {
    "url": "https://www.zalando.fr/casio-collection-retro-montre-a-affichage-digital-goldfarben-c1552e005-f11.html",
    "depart": 57.95,
    "ancien": 64.95,
-   "actuel": 57.95,
-   "min": 57.95,
+   "actuel": 54.95,
+   "min": 54.95,
    "dispo": true
   },
   "acc10": {
@@ -2107,7 +2107,7 @@ window.PRIX = {
    "url": "https://www.zalando.fr/casio-unisex-montre-black-c1554m018-q12.html",
    "depart": 26.95,
    "ancien": 29.95,
-   "actuel": 26.95,
+   "actuel": 29.95,
    "min": 26.95,
    "dispo": true
   },
@@ -2147,7 +2147,7 @@ window.PRIX = {
    "url": "https://www.zalando.fr/tommy-hilfiger-flag-beanie-unisex-bonnet-black-to154p01o-q11.html",
    "depart": 35.95,
    "ancien": 44.95,
-   "actuel": 35.95,
+   "actuel": 38.35,
    "min": 35.95,
    "dispo": true
   },
@@ -2177,7 +2177,7 @@ window.PRIX = {
    "url": "https://www.zalando.fr/tommy-jeans-ess-daily-sac-banane-black-tob52h076-q11.html",
    "depart": 37.65,
    "ancien": 49.95,
-   "actuel": 37.65,
+   "actuel": 49.95,
    "min": 37.65,
    "dispo": true
   },
@@ -2199,7 +2199,7 @@ window.PRIX = {
    "ancien": null,
    "actuel": 17.95,
    "min": 17.95,
-   "dispo": true
+   "dispo": false
   },
   "acc20": {
    "nom": "Ceinture en cuir noire",
@@ -2219,7 +2219,7 @@ window.PRIX = {
    "ancien": null,
    "actuel": 29.95,
    "min": 29.95,
-   "dispo": true
+   "dispo": false
   },
   "pull56": {
    "nom": "Pull col zippé marine",
@@ -2237,7 +2237,7 @@ window.PRIX = {
    "url": "https://www.uniqlo.com/fr/fr/products/E486078-000/00?colorDisplayCode=69",
    "depart": 39.9,
    "ancien": 49.9,
-   "actuel": 39.9,
+   "actuel": 49.9,
    "min": 39.9,
    "dispo": true
   },
@@ -2287,7 +2287,7 @@ window.PRIX = {
    "url": "https://www.notino.fr/armaf/club-de-nuit-men-intense-eau-de-toilette-pour-homme/p-654777/",
    "depart": 25.5,
    "ancien": null,
-   "actuel": 25.5,
+   "actuel": 26.3,
    "min": 25.5,
    "dispo": true
   }
